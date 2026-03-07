@@ -1,5 +1,5 @@
 # 💫 Hi 👋, I'm Ankit Singh
-**A passionate DevOps Engineer || Editor **
+**A passionate Artificial Intelligence & Machine Learning Engineer || Editor **
 
 Email Me 👉 ✉️ **ankitsingh89480@gmail.com** For Collaboration/Project or Anything Else. 😊😊
 
